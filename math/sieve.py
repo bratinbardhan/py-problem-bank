@@ -10,3 +10,9 @@ def sieve(n):
                 prime[m] = False
         p += 1
     return [i for i, ok in enumerate(prime) if ok]
+
+
+if __name__ == '__main__':
+    assert sieve(10) == [2, 3, 5, 7]
+    assert sieve(1) == []
+    print('ok')
