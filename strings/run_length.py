@@ -11,3 +11,9 @@ def rle_encode(s):
             cur, count = ch, 1
     out.append(f'{cur}{count}')
     return ''.join(out)
+
+
+if __name__ == '__main__':
+    assert rle_encode('aaabbc') == 'a3b2c1'
+    assert rle_encode('') == ''
+    print('ok')
