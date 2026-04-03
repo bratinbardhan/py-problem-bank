@@ -22,3 +22,9 @@ def kmp_find(text, pat):
             if j == len(pat):
                 return i - j + 1
     return -1
+
+
+if __name__ == '__main__':
+    assert kmp_find('abxabcabcaby', 'abcaby') == 6
+    assert kmp_find('hello', 'xyz') == -1
+    print('ok')
