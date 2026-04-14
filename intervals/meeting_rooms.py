@@ -9,3 +9,8 @@ def min_rooms(intervals):
         cur += delta
         best = max(best, cur)
     return best
+
+
+if __name__ == '__main__':
+    assert min_rooms([(0, 30), (5, 10), (15, 20)]) == 2
+    print('ok')
