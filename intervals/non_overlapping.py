@@ -10,3 +10,8 @@ def min_removals(intervals):
         else:
             end = e
     return removed
+
+
+if __name__ == '__main__':
+    assert min_removals([[1, 2], [2, 3], [3, 4], [1, 3]]) == 1
+    print('ok')
