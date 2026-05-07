@@ -20,3 +20,8 @@ def spiral_order(mat):
                 out.append(mat[r][left])
             left += 1
     return out
+
+
+if __name__ == '__main__':
+    assert spiral_order([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) == [1, 2, 3, 6, 9, 8, 7, 4, 5]
+    print('ok')
