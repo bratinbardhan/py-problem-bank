@@ -6,3 +6,8 @@ def rotate_cw(mat):
     for row in mat:
         row.reverse()
     return mat
+
+
+if __name__ == '__main__':
+    assert rotate_cw([[1, 2], [3, 4]]) == [[3, 1], [4, 2]]
+    print('ok')
