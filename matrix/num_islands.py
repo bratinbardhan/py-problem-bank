@@ -20,3 +20,9 @@ def num_islands(grid):
                 dfs(r, c)
                 count += 1
     return count
+
+
+if __name__ == '__main__':
+    g = [['1', '1', '0'], ['1', '0', '0'], ['0', '0', '1']]
+    assert num_islands(g) == 2
+    print('ok')
