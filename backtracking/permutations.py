@@ -13,3 +13,8 @@ def permute(nums):
                 used[i] = False
     bt([], [False] * len(nums))
     return res
+
+
+if __name__ == '__main__':
+    assert len(permute([1, 2, 3])) == 6
+    print('ok')
