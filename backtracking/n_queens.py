@@ -14,3 +14,9 @@ def count_n_queens(n):
             cols.remove(c); d1.remove(r - c); d2.remove(r + c)
     bt(0)
     return ans
+
+
+if __name__ == '__main__':
+    assert count_n_queens(4) == 2
+    assert count_n_queens(8) == 92
+    print('ok')
