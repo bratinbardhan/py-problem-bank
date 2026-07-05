@@ -13,3 +13,8 @@ def combination_sum(cands, target):
             path.pop()
     bt(0, target, [])
     return res
+
+
+if __name__ == '__main__':
+    assert combination_sum([2, 3, 6, 7], 7) == [[2, 2, 3], [7]]
+    print('ok')
