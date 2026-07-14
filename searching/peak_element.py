@@ -7,3 +7,9 @@ def find_peak(nums):
         else:
             r = m
     return l
+
+
+if __name__ == '__main__':
+    idx = find_peak([1, 2, 3, 1])
+    assert idx == 2
+    print('ok')
