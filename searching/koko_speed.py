@@ -10,3 +10,8 @@ def min_speed(piles, h):
         else:
             l = m + 1
     return l
+
+
+if __name__ == '__main__':
+    assert min_speed([3, 6, 7, 11], 8) == 4
+    print('ok')
