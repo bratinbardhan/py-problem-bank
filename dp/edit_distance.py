@@ -12,3 +12,8 @@ def edit_distance(a, b):
                 dp[j] = 1 + min(prev, dp[j], dp[j - 1])
             prev = temp
     return dp[n]
+
+
+if __name__ == '__main__':
+    assert edit_distance('horse', 'ros') == 3
+    print('ok')
