@@ -8,3 +8,8 @@ def word_break(s, word_dict):
                 dp[i] = True
                 break
     return dp[-1]
+
+
+if __name__ == '__main__':
+    assert word_break('leetcode', ['leet', 'code']) is True
+    print('ok')
