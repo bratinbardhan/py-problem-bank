@@ -1,5 +1,6 @@
 # py-problem-bank
 
-Self-contained Python solutions.
+Self-contained Python practice solutions across math, bits, strings, intervals, greedy, matrix, backtracking, searching, heaps, and DP.
 
-Completed so far: 24 problems across math, bits, strings, intervals, greedy, matrix, backtracking, searching, heaps, and dp.
+Run all checks:
+    python run_all.py
